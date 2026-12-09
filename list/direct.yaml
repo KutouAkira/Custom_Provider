@@ -15,6 +15,7 @@ payload:
   # - DOMAIN,prts.plus
   # - DOMAIN-SUFFIX,maa.plus
   - DOMAIN-SUFFIX,www.temu.com
+  - DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 
   # DNS
   - DST-PORT,853
